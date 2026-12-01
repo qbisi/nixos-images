@@ -20,6 +20,10 @@ buildLinux {
       name = "libbpf-fix-discarded-qualifiers-under-c23";
       patch = ../patches/kernel/6.6/libbpf-fix-discarded-qualifiers-under-c23.patch;
     }
+    {
+      name = "tools-linux-types-add-128-bit-integer-types";
+      patch = ../patches/kernel/6.6/tools-linux-types-add-128-bit-integer-types.patch;
+    }
   ];
 
   structuredExtraConfig = with lib.kernel; {
